@@ -79,3 +79,6 @@ $\rightarrow$ Modelo de implementación (nube, híbrido, on-premises) responde �
 ![Similitudes entre AWS y la TI tradicional](../imagenes/img3.png)
 
 Por ello casi todo lo que se puede necesitar de un centro de datos tradicional se encuentra dentro de AWS. 
+
+# Aprendizajes
+![seccion 1 ](../imagenes/img9.png)

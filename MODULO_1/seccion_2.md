@@ -12,3 +12,6 @@
 5. **Dejar de gastar dinero en la ejecucuión y el mantenimiento de centros de datos:** Es nuevamente la idea de enfocarnos en los verdaderos proyectos de la empresa en lugar de preocuparse por infraestructura compleja que puede llegar a ser muy compleja. 
 
 6. **Adquirir escala mundial en cuestión de minutos:** Permite implementar su aplicación en varias regiones de AWS alrededor del mundo con solo unos clics ofreciendo menor latencia y mejor experiencia a los clientes de una manera sencilla y con un costo mínimo. 
+
+# Aprendizajes
+![seccion 2 ](../imagenes/img10.png)

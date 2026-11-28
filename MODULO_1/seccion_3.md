@@ -17,7 +17,7 @@ AWS es una plataformaen la nube segura que ofrece un amplio conjunto de producto
 * Solo paga por los servicios indivuales que necesita, en la medida en que los utilice. 
 * Los servicios de AWS trabajan en conjunto como piezas fundamentales. 
 
-De esta manera la facturación por AWS se convierte en un gasto operativo en lugar de una inversión de capital (usar por lo que se usa, cuando se usa como los servicios públicos). Además, se puede pensar en estos servicios como bloques de creación que se encadenan e interconectan rápidamente  para poder ensamblarse rápidamente y crear soluciones y luego poder cambiarlas según las necesidades. 
+De esta manera la facturación por AWS se convierte en un gasto operativo en lugar de una inversión de capital (pagar por lo que se usa, cuando se usa como los servicios públicos). Además, se puede pensar en estos servicios como bloques de creación que se encadenan e interconectan rápidamente  para poder ensamblarse rápidamente y crear soluciones y luego poder cambiarlas según las necesidades. 
 
 ## Categorías de AWS: 
 ![categorías](../imagenes/img4.png)
@@ -48,3 +48,6 @@ Hay 3 formas principales con las que se puede interactura con AWS.
 2. Interfaz de línea de comandos (AWS CLI): Acceso a los servicios mediante comandos discretos o scripts. Usando cualquier sistema operativo. 
 
 3. kits de desarrollo de software (SDK): Acceso a los servicios directamente desde código (como java, python, etc)
+
+# Aprendizajes
+![seccion 3 ](../imagenes/img11.png)
