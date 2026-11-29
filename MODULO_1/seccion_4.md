@@ -32,4 +32,4 @@ En este caso las partes interesadas son el director de seguridad de la informaci
 Los miembros del equipo de operaciones incluyen al administrdor de operaciones de TI, a los administradores de soporte de TI con el fin de definir como se administran los negocios diarios, trimestrales y anuales. 
 
 # Aprendizajes
-![seccion 4 ](../imagenes/img12.png)
+![seccion 4 ](../imagenes/img12.png)j
