@@ -4,7 +4,7 @@ En la infraestructura tradicional existen varios costos fijos, tambíen conocido
 Comparar un servidor físico propio es difícil compararlo con la nube de AWS pues son opciones diferentes, además, usan distintos conceptos y terminos, entonces **¿Cómo identificar la mejor opción?** puede identificarse la mejor opción comparando una solución física con la solución en la nube, pero para hacer esta comparación adecuada hay que entender el siguiente término financiero: 
 
 ## COSTO TOTAL DE PROPIEDAD (TCO)
-El costo total de propiedad es la estiamción financiera que ayuda a identificar los costos directos e indirectos de un sistema. 
+El costo total de propiedad es la estimación financiera que ayuda a identificar los costos directos e indirectos de un sistema. 
 
 ¿Por qué usarlo?
 
@@ -12,7 +12,7 @@ El costo total de propiedad es la estiamción financiera que ayuda a identificar
 
 * Para presupuestar y desarrollar el caso de negocio para migrar a la nube. 
 
-La calculadora de costo total de propieda de AWS es una herramienta que puede utilizar para comprar una implentación física con su equivalente en la nube de AWS, todo con el fin de justificar una solución de implementación óptima
+La calculadora de costo total de propiedad de AWS es una herramienta que puede utilizar para comprar una implentación física con su equivalente en la nube de AWS, todo con el fin de justificar una solución de implementación óptima
 
 ## Consideraciones sobre el costo total de propiedad
 
@@ -25,9 +25,34 @@ ejemplo
 
 Recuerde que la solución física incluye más categorías y requiere una inversión inicial en términos de dinero y tiempo, además, sigue generando costos, independientemente de si la capacidad se utiliza o no. En contraste, la solución de AWS se aprovisiona según sea necesario, y los recursos se retiran cuando ya no los necesita lo cual se traduce a **costos generales más bajos**. 
 
-La calculadora de costo mensual de AWS es lasegunda herramienta de precios que ofrece AWS para obtener transparencia sobre los precios de la implementación. Permite calcular el costo mensual de AWS. PUede usarse para agregar, modificar y eliminar servicios y, así, recalcular automáticamente el cargo mensual estimado. La calculadora incorpora los precios de todos los servicios en todas las regiones. 
+La calculadora de costo mensual de AWS es la segunda herramienta de precios que ofrece AWS para obtener transparencia sobre los precios de la implementación. Permite calcular el costo mensual de AWS. Puede usarse para agregar, modificar y eliminar servicios y, así, recalcular automáticamente el cargo mensual estimado. La calculadora incorpora los precios de todos los servicios en todas las regiones. 
 
 
 Existen dos herramientas llamadas la calculadora de costo total de propiedad y la calculadora de costo mensual que sirven para hacer comparacione con un servidor físico con comparación contra AWS y la otra sirve para simular los costos mensuales de los servicios de la nube respectivamente. Para ingresar a ellas hay que buscar en la página de AWS TCO calculator o Monthly calculator. 
 
+--------------------
+
+Mi resúmen: Para saber si un sistema físico o en la nube me es rentable debo conocer el costo total de propiedad que viene a ser una comparación justa de lo que necesito y poder ver cuales son los beneficios. AWS cuenta con una herramienta de calculadora de simulación para ver el equivalente a un sistema físico en AWS y fundamentar la respuesta de esto. Es importante tener en cuenta que obviamente tener un servidor físico cuenta con muchas más categorías que uno en la nube y en general pasar toda la infraestructura física a la nube hace ahorrar alrededor de 96% de costos. 
+
+AWS también cuenta con otra herramienta que se llama el costo de mantenimiento mensual para simular el uso mensual de AWS y con ello tener una razón más para hacer uso de la nube o no. 
+
 # Caso práctico: Costo total de propiedad. 
+
+### contexto
+Caso de DelaWare North, una empresa de gastronomías y hotelería. Atiende a más de 500 millones de clientes y 200 ubicacione sen el mundo y con ventas de 3000 millones anuales. 
+
+### problema
+El centro de datos en las instalaciones de la empresa estaba resultando demasiado costoso e ineficaz para respaldar las operaciones empresariales a nivel global. Tenían que actualizar constantemente sus equipos antiguos para poder implementar rápidamente nuevas soluciones que puedieran cumplir con los requisitos de los clientes y el director de informaicón declaró que Delaware North tenía que encontrar una mejor solución. 
+
+### Solución
+En 2013 Delaware North migró 50 sitios web a AWS como banco de pruebas. Realizó una evaluación para ver si podían trasladar todas sus cargas de trabajo a AWS y el proceso de evaluación se basó en 3 criterios: 
+
+1. La solución en la nube necesitaba contar con un amplio conjunto de tecnologías que pueda cargar todas las cargas de trabajo empresariales de Delawasre North. Y brindar soporte para funciones críticas.  
+
+2. Características de flexiblidad para modificar procesos de TI prinicipales y  así mejorar la eficiencia de reducir los costos. 
+
+3. Cómo requisito financiero, se necesita comprobar un retorno de la inversión que les sea viable dejar atrás su entorno de centro de datos existente
+
+![alt text](../image3.png)
+
+Al empezar a usar la nube se dieron cuenta que era más que suficiente para cumplir los requisitos técnicos de la empresa y ahorro alrededor de 3.5 millone sde dolares y su hardware de servidores en más de un 90%. El cambi físico más radical fue la eliminación de 205 servidores pues todo se trasladó a AWS y desde los seis meses desde el inicio de la migración a la nube. Delaware North notó los beneficios de la consodilación de su centro de datos, la conformidad con al seguridad, la recuperación de desastres y los tiempos más rápidos de implmentación para nuevos servicios.   
