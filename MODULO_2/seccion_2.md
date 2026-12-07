@@ -53,6 +53,6 @@ En 2013 Delaware North migró 50 sitios web a AWS como banco de pruebas. Realiz�
 
 3. Cómo requisito financiero, se necesita comprobar un retorno de la inversión que les sea viable dejar atrás su entorno de centro de datos existente
 
-![alt text](../image3.png)
+![alt text](../imagenes/image3.png)
 
 Al empezar a usar la nube se dieron cuenta que era más que suficiente para cumplir los requisitos técnicos de la empresa y ahorro alrededor de 3.5 millone sde dolares y su hardware de servidores en más de un 90%. El cambi físico más radical fue la eliminación de 205 servidores pues todo se trasladó a AWS y desde los seis meses desde el inicio de la migración a la nube. Delaware North notó los beneficios de la consodilación de su centro de datos, la conformidad con al seguridad, la recuperación de desastres y los tiempos más rápidos de implmentación para nuevos servicios.   

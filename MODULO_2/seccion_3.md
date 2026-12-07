@@ -8,7 +8,7 @@ AWS organizations incluye funciones de facturación unificada y de administraci�
 ## Terminología de AWS organizations
 ![alt text](../imagenes/image4.png)
 
-El diagrama muestra una organización básica o nodo de raíz que consta de siete cuentas organizadas en cuatro unidades u OU(organizative unite). La unidad organizativa es una ramificación de cuentas que incluso puede contener otras ramificaciones. Esta jerarquía es como un árbol al revés, con la raíz en la parte superior. 
+El diagrama muestra una organización básica o nodo de raíz que consta de siete cuentas organizadas en cuatro unidades organizacionales u OU(organizative unite). La unidad organizativa es una ramificación de cuentas que incluso puede contener otras ramificaciones. Esta jerarquía es como un árbol al revés, con la raíz en la parte superior. 
 
 * Una ramificación solo puede tener un elemento principal y cada cuenta puede ser miembro de solo una ramificación. 
 
