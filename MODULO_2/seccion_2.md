@@ -25,14 +25,46 @@ ejemplo
 
 Recuerde que la solución física incluye más categorías y requiere una inversión inicial en términos de dinero y tiempo, además, sigue generando costos, independientemente de si la capacidad se utiliza o no. En contraste, la solución de AWS se aprovisiona según sea necesario, y los recursos se retiran cuando ya no los necesita lo cual se traduce a **costos generales más bajos**. 
 
-La calculadora de costo mensual de AWS es la segunda herramienta de precios que ofrece AWS para obtener transparencia sobre los precios de la implementación. Permite calcular el costo mensual de AWS. Puede usarse para agregar, modificar y eliminar servicios y, así, recalcular automáticamente el cargo mensual estimado. La calculadora incorpora los precios de todos los servicios en todas las regiones. 
+### calculadora de costo mensual de AWS
+Es la segunda herramienta de precios que ofrece AWS para obtener transparencia sobre los precios de la implementación. Puede usarla para: 
 
+* Permite calcular el costo mensual de AWS.
+* Identificar oportunidades para reducir los costos mensuales.  
+* Modelar soluciones antes de construirlas. 
+* Explorar puntos de precio y los cálculos por debajo de sus estimaciones. 
+* Encuentre los tipos de instancias disponibles y condiciones contractuales que se ajustan a sus necesidades.
+
+Puede usarse para agregar, modificar y eliminar servicios y, así, recalcular automáticamente el cargo mensual estimado. La calculadora incorpora los precios de todos los servicios en todas las regiones. 
+
+Acceso a la calculadora de precios de AWS: https://calculator.aws/#/
 
 Existen dos herramientas llamadas la calculadora de costo total de propiedad y la calculadora de costo mensual que sirven para hacer comparacione con un servidor físico con comparación contra AWS y la otra sirve para simular los costos mensuales de los servicios de la nube respectivamente. Para ingresar a ellas hay que buscar en la página de AWS TCO calculator o Monthly calculator. 
 
---------------------
+### Consideraciones de beneficios adicionales
 
-Mi resúmen: Para saber si un sistema físico o en la nube me es rentable debo conocer el costo total de propiedad que viene a ser una comparación justa de lo que necesito y poder ver cuales son los beneficios. AWS cuenta con una herramienta de calculadora de simulación para ver el equivalente a un sistema físico en AWS y fundamentar la respuesta de esto. Es importante tener en cuenta que obviamente tener un servidor físico cuenta con muchas más categorías que uno en la nube y en general pasar toda la infraestructura física a la nube hace ahorrar alrededor de 96% de costos. 
+#### Beneficios duros
+
+• Reducción del gasto en cómputo, almacenamiento, redes y seguridad
+
+• Reducción de las compras de hardware y software (CapEx)
+
+• Reducción en los costos operativos, respaldo y recuperación ante desastres
+
+• Reducción del personal de operaciones
+
+#### Beneficios blandos
+•Reutilización de servicios y aplicaciones que permiten definir (y redefinir soluciones) utilizando el mismo servicio de nube
+
+•Mejor productividad de los desarrolladores
+
+•Aumente la satisfacción del cliente
+
+•Procesos empresariales ágiles que puedan responder rápidamente a oportunidades nuevas y emergentes
+
+•Aumentar el alcance global
+
+### Mi resúmen
+Para saber si un sistema físico o en la nube me es rentable debo conocer el costo total de propiedad que viene a ser una comparación justa de lo que necesito y poder ver cuales son los beneficios. AWS cuenta con una herramienta de calculadora de simulación para ver el equivalente a un sistema físico en AWS y fundamentar la respuesta de esto. Es importante tener en cuenta que obviamente tener un servidor físico cuenta con muchas más categorías que uno en la nube y en general pasar toda la infraestructura física a la nube hace ahorrar alrededor de 96% de costos. 
 
 AWS también cuenta con otra herramienta que se llama el costo de mantenimiento mensual para simular el uso mensual de AWS y con ello tener una razón más para hacer uso de la nube o no. 
 
