@@ -16,9 +16,9 @@ En este módulo se verán:
 
 * En el mapa que aparece en https://aws.amazon.com/es/about-aws/global-infrastructure/regions_az/ se muestran las regiones de AWS actuales y otras que estarán disponibles próximamente.
 
-![alt text](image.png)
+![alt text](imagenes/image.png)
 
-La imagen muestra las 22 regiones actuales.
+La imagenes/imagen muestra las 22 regiones actuales.
 
 ## Regiones en AWS
 ¿Qué son las regiones de AWS? Una región de AWS es una zona geográfica física con una o más zonas de disponibilidad; a su vez, cada zona de disponibilidad consta de uno o más centros de datos.
@@ -52,7 +52,7 @@ Hay algunos factores que se deben tener en cuenta al seleccionar la región o la
 >
 > Unidad: se mide en milisegundos (ms). 1 ms = 0,001 segundos.
 >
-> ![alt text](image-1.png)
+> ![alt text](imagenes/image-1.png)
 >
 > Cada fila es el tiempo de ida y vuelta desde tu ubicación actual hasta esa región de AWS. Cuanto menor, mejor.
 >
@@ -67,7 +67,7 @@ Hay algunos factores que se deben tener en cuenta al seleccionar la región o la
 
 ## Zonas de disponibilidad
 
-![alt text](image-2.png)
+![alt text](imagenes/image-2.png)
 
 Región → Zonas de disponibilidad (AZ) → Centros de datos
 
@@ -108,7 +108,7 @@ AWS obtiene equipos de red personalizados de varios fabricantes de dispositivos 
 
 ## Puntos de presencia
 
-![alt text](image-3.png)
+![alt text](imagenes/image-3.png)
 
 **Amazon CloudFront** es una red de entrega de contenido que se utiliza para distribuir contenido a los usuarios finales con el fin de reducir la latencia. **Amazon Route 53** es un servicio de sistema de nombres de dominio (DNS). Las solicitudes dirigidas a uno de estos servicios se enrutan automáticamente a la ubicación de borde más cercana para reducir la latencia.
 
@@ -148,4 +148,4 @@ Consideremos, entonces, los beneficios que ofrece esta infraestructura:
     * Tiempo de inactividad minimizado.
     * Sin intervención humana.
 
-![alt text](image-4.png)
+![alt text](imagenes/image-4.png)

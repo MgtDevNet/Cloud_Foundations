@@ -12,19 +12,19 @@ La infraestructura global de AWS se puede dividir en tres elementos:
 
 Esta infraestructura proporciona la plataforma para un amplio conjunto de servicios que se prestan como una utilidad bajo demanda que está disponible en segundos con el sistema de pagos. 
 
-![alt text](image-5.png)
+![alt text](imagenes/image-5.png)
 
 ## Categorías de servicios de AWS
 
 AWS ofrece un amplio conjunto de servicios basados en la nube y existen 23 categorías de productos o servicios diferentes, y cada categoría consta de uno o más servicios (en el curso solo se presentan los principales). 
 
-![alt text](image-6.png)
+![alt text](imagenes/image-6.png)
 
 Las encerradas en recuadros grises son las que se verán en este curso y son las más básicas para introducirse a AWS:  
 
 ### Categoría de servicio de almacenamiento
 
-![alt text](image-7.png)
+![alt text](imagenes/image-7.png)
 
 #### Servicios de almacenamiento de AWS
 ##### **Amazon Simple Storage Service (Amazon S3).**
@@ -91,7 +91,7 @@ Para el examen:
 
 ### Categoría de servicios de informática
 
-![alt text](image-8.png)
+![alt text](imagenes/image-8.png)
 
 ##### **Amazon EC2**
 Proporciona capacidad de cómputo de tamaño ajustable en forma de máquinas virtuales (instancias) en la nube. El usuario elige el sistema operativo, la CPU, la memoria y el almacenamiento, y administra todo lo que instala en ellas (IaaS).
@@ -115,7 +115,7 @@ Servicio para implementar y escalar aplicaciones y servicios web en servidores c
 
 ##### **AWS Lambda**
 Permite ejecutar código sin aprovisionar ni administrar servidores (serverless). El código se ejecuta en respuesta a eventos y solo se paga por el tiempo de cómputo utilizado; no hay cargos cuando el código no se está ejecutando.
-- **Caso de uso:** redimensionar automáticamente una imagen cada vez que se sube a Amazon S3.
+- **Caso de uso:** redimensionar automáticamente una imagenes/imagen cada vez que se sube a Amazon S3.
 
 ##### **Amazon Elastic Kubernetes Service (Amazon EKS)**
 Facilita la implementación, la administración y el escalado de aplicaciones en contenedores que utilizan Kubernetes en AWS, sin tener que administrar el plano de control de Kubernetes.
@@ -145,7 +145,7 @@ Los servicios de AWS están diseñados para combinarse, y una arquitectura norma
 
 ### Categoría de servicios de base de datos
 
-![alt text](image-9.png)
+![alt text](imagenes/image-9.png)
 
 ##### **Amazon Relational Database Service (Amazon RDS)**
 Servicio de base de datos relacional en la nube, escalable y fácil de configurar y operar. Proporciona capacidad ajustable y automatiza tareas administrativas que requieren mucho tiempo, como el aprovisionamiento de hardware, la configuración de la base de datos, la aplicación de parches y la creación de copias de seguridad. Es compatible con motores como MySQL, PostgreSQL, MariaDB, Oracle y SQL Server.
@@ -175,7 +175,7 @@ Base de datos NoSQL de documentos y clave-valor, completamente administrada, que
 
 ### Categoría de servicio de redes y entrega de contenido
 
-![alt text](image-10.png)
+![alt text](imagenes/image-10.png)
 
 ##### **Amazon Virtual Private Cloud (Amazon VPC)**
 Permite aprovisionar secciones aisladas lógicamente de la nube de AWS para lanzar recursos en una red virtual que el usuario define. Se controlan los rangos de direcciones IP, las subredes (públicas y privadas), las tablas de rutas y los gateways.
@@ -233,7 +233,7 @@ Servicio administrado de protección contra ataques de denegación de servicio d
 
 
 ### Categoría de servicios de administración de costos de AWS
-![alt text](image-11.png)
+![alt text](imagenes/image-11.png)
 
 ##### **Informe de uso y costo de AWS (AWS Cost and Usage Report)**
 Contiene el conjunto más completo de datos disponibles sobre el costo y el uso de AWS, e incluye metadatos adicionales sobre los servicios, los precios y las reservas. Los datos se pueden descargar y analizar con otras herramientas.
@@ -256,7 +256,7 @@ Interfaz fácil de usar para visualizar, comprender y administrar los costos y e
 | **AWS Cost Explorer** | Visualizar y analizar costos a lo largo del tiempo | Gráficas, tendencias, visualizar costos |
 
 ### Categoría de servicios de administración y gobernanza
-![alt text](image-12.png)
+![alt text](imagenes/image-12.png)
 
 ##### **Consola de administración de AWS (AWS Management Console)**
 Interfaz de usuario basada en la web que permite acceder a la cuenta de AWS y administrar sus servicios de forma visual.

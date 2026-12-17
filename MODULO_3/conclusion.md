@@ -6,7 +6,7 @@ En resúmen, en este módulo, aprendió a hacer lo siguiente:
 * Identificar los servicios de AWS y sus categorías. 
 
 ## Pregunta de examen
-![alt text](image-13.png)
+![alt text](imagenes/image-13.png)
 
 La respuesta correcta es la B. Pues son herramientas para una respusta mucho más rápida para el cliente. 
 
@@ -20,4 +20,3 @@ La respuesta correcta es la B. Pues son herramientas para una respusta mucho má
 
 * Las ubicaciones de borde no tiene por qué encontrarse en lamisma área genral que las regiones. 
 
- 
