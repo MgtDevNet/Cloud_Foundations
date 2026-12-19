@@ -20,3 +20,44 @@ IAM permite definir algunos elementos que así lo requieren:
 4. Un rol es un mecanismo para conceder acceso temporal a los servicios de AWS. Por ejemplo, un usuario puede asumir un rol para acceder a un servicio que no está disponible normalmente. El usuario asume el rol, se ocupa del servicio según sea necesario y, luego, vuelve a su acceso habitual. Esto es similar al comando `sudo` en los sistemas operativos Linux, con que el que un usuario puede realizar una función administrativa que no suele estar disponible para él. Un rol es una forma de conceder acceso a los recursos de forma temporal y solo a determinadas aplicaciones o usuarios. 
 
 ## Autenticarse como usuario de IAM para obtener acceso 
+La autenticación es un concepto básico de segurida informática. Un usuario o un sistema debe, en primer lugar, demostrar su identidad presentando algún tipo de identificación para demostrar quién es antes de poder entrar a un área restringida, esto aplica para conceder acceso a los servicios de AWS. Cuando define un usuario de Identity and Acces Managment, selecciona qué tipo de acceso se le permitirá. Puede asignar dos tipos diferentes de acceso a los usuarios como sigue: 
+
+1. Acceso mediante programación:
+- Se autentica con lo siguiente: 
+    - ID de clave de acceso. 
+    - Clave de acceso secreta. 
+
+-Proporciona acceso a la **CLI de AWS** y al **SDK de AWS**. 
+
+2. Acceso a la consola de administraicón de AWS. 
+- Se autentica con lo siguiente: 
+    - ID de cuenta o alias de 12 dígitos. 
+    - Nombre de usuario de IAM. 
+    - Contraseña de IAM. 
+- Se está habilitada, Multi-Factor Autethentication (MFA) solicita un código de autenticación.  
+
+**MFA DE IAM**
+Para aumentar la seguridad de los servicios, se recomienda habilitar la MFA que significa Multi-Factor Authentication y es una forma de agregar información adicional para que se conceda acceso a un usuario, es decir, además de agregar el nombre de usuario y contraseña, MFA requiere un código de autenticación único para acceder a los servicios de AWS.La idea es protegerse en caso de que se ponga en reisgo una contraseña, incluso si alguien conoce el ID y la contraseña del usuario. Esto hace que sea mucho más difícil violar la seguridad de una cuenta. 
+
+Las opciones para generar el token de autenticación MFA incluyen aplicaiones virtuales compatibles con MFA, como Google Authenticator, dispositivos MFA físcos, como los de Gemalto.
+
+## Autorización: qué acciones están permitidas. 
+La autorización es el proceso en el que se determina qué permisos se deben conceder a un usuario o servicio. Una vez que se ha autenticado un usuario, para obtener acceso a cualquier servicio, debe ser autorizado. 
+
+![alt text](image-4.png)
+
+
+De forma predeterminada, los usuarios de Identity and Access managment. Por lo tanto, debe conceder los permisos de forma explícita creando una política y asociándola al usuario según corresponda. La idea de que los grupos de usuario y los roles no tengan acceso cuando se crean está relacionado con el **principio del mínimo privilegio** que consiste en otorgar la mínica cantidad de permisos que se necesiten para realizar un tarea determada. Este concepto de mínimo privilegio es un concepto importante para la seguridad informática el cual promueve que conceda a los usuarios únicamente los privilegios mínimos que estos necesiten. Seguir este consejo de seguridad sobre conceder el mínimo privilegio es una práctica recomendada. 
+
+Los permisos determinan qué recursos y operaciones están permitidas: 
+
+- De forma predeterminada, todos los permisos están denegados implícitamente, es decir, la mayoría de recursos están cerrados en el momento de creación y usted concede el acceso a ellos o asocia políticas a los usuarios, los grupos o los roles.
+
+- Si algo está denegado explícitamente, nunca de permite. 
+
+- Determine las tareas que tienen que realizar los usuarios y elabora políticas para permitirles completar SOLO dichas tareas . 
+
+## Políticas de IAM
+Una política de Identity and Access managment, es un documento escrito con notación de objetos JavaScript (JSON) que enumera los permisos que habilitan o deniegan el acceso a los servicios en AWS. 
+
+Existen dos tipos de políticas de IAM: basadas en identidad y basadas en recursos. 
