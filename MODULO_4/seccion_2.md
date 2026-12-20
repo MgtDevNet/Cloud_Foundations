@@ -53,7 +53,7 @@ Los permisos determinan qué recursos y operaciones están permitidas:
 
 - De forma predeterminada, todos los permisos están denegados implícitamente, es decir, la mayoría de recursos están cerrados en el momento de creación y usted concede el acceso a ellos o asocia políticas a los usuarios, los grupos o los roles.
 
-- Si algo está denegado explícitamente, nunca de permite. 
+- Si algo está denegado explícitamente, nunca se permite. 
 
 - Determine las tareas que tienen que realizar los usuarios y elabora políticas para permitirles completar SOLO dichas tareas . 
 
@@ -61,3 +61,51 @@ Los permisos determinan qué recursos y operaciones están permitidas:
 Una política de Identity and Access managment, es un documento escrito con notación de objetos JavaScript (JSON) que enumera los permisos que habilitan o deniegan el acceso a los servicios en AWS. 
 
 Existen dos tipos de políticas de IAM: basadas en identidad y basadas en recursos. 
+
+#### Políticas basadas en identidad
+- Estas políticas asocian una política a cualquier entidad de IAM. 
+    - Un usuario de IAM, un grupo de IAM, o un rol de IAM. 
+
+- Las políticas especifican lo siguiente: 
+    - Acciones que puede realizar la entidad. 
+    - Acciones que la entidad no puede realizar. 
+
+- Una sola política se puede asociar a varias entidades. 
+- Una sola entidad puede tener varias políticas asociadas a ella. 
+
+#### Políticas basadas en recursos
+- Están sociadas a un recurso (como un buckey de S3). 
+
+----------------------------
+Veamos un ejemplo de política de IAM. 
+
+![alt text](image-5.png)
+
+Toda acción que no esté explícitamente permitida, estará denegada y toda acción que esté explícitamente denegada, lo estará siempre, es decir, **el acceso instantáneo no existe hasta que lo permita de manera explícita con una política**; sin embargo, si una política deniega explícitamente un acceso no importa si este acceso se permite en otro lugar. 
+
+Si existe una contradicción entre una declaración de permiso o una denegación, la declaración de denegación siempre gana. 
+
+En el ejemplo se permite el acceso a la tabla de DynamoDB cuyo nombre está representado por `table-name` y al buckey de S3, cuyo nombre está representaqdo por `bucket-name`, así como a todos los objetos que contiene. La política también incluye un elemento explícito llamado **NotResource** que ayuda a garantizar que los usuarios no puedan usar nigún otro recurso de DynamoDB o S3. 
+
+Aunque se hayan concedido permisos en otra política, el acceso se denegará. 
+
+### Políticas basadas en recursos
+![alt text](image-6.png)
+
+Mientras las políticas basadas en identidad se asocian a un usuario, grupo o rol las políticas basadas en recursos se asocian aun recurso, como un bucket de S3. Estas políticas para buckets especifican quién puede obtener acceso al recurso y que acciones puede realizar en él, además, estas políticas son insertadas solamente y no pueden administrarse, adicionalmente, solo se admiten en algunos servicios de AWS.  
+
+
+## Permisos de IAM
+![alt text](image-7.png)
+
+Las políticas de IAM permiten ajustar en detalle los privilegios que se conceden a usuarios, grupos y roles de IAM, además de a algunos recursos. Cuando IAM determina si se concede un permiso, primero comprueba la existencia de políticas de denegación explícita. Si no existe ninguna denegación explícita, comprueba si existen políticas de permiso explícito y si no existen declaraciones explícitas de permiso o denegación IaM vuelve al valor predeterminado el cual es denegar acceso. Todo esto es lo que llamamos denegación implícita pues el usuario solo podrá realizar la acción si esta se permite explícitamente y no existen declaraciones de denegación en ningún otro lugar. 
+
+## Grupos de IAM
+![alt text](image-8.png)
+
+Un grupo de IAM es un conjunto de usuarios de IAM. Un grupo de usa para conceder los mismos permisos a varios usuarios y se conceden los permisos cuando se acosia la política o políticas de IAM al grupo. Un usuario puede pertenecer a varios grupos. No hay grupos predeterminados. Los grupos no pueden estar anidados. 
+
+
+
+
+## Roles de IAM
