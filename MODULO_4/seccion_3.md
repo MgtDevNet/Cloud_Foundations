@@ -34,3 +34,46 @@ CloudTrail está habilitado de forma predetermianda cuando crea su cuenta y mant
 
 ### Paso 4. Habilite un informe de facturación, como el informe de uso y costo de AWS. 
 ![alt text](image-14.png)
+
+
+
+#### Laboratorio
+- Lo que el lab quiere que entiendas
+- Los usuarios nacen sin permisos (mínimo privilegio).
+- Los permisos se asignan a grupos y los usuarios los heredan.
+- Lo que no está permitido explícitamente, está denegado.
+- Hay políticas administradas (reutilizables) e insertadas (de una sola identidad).
+- El usuario de IAM entra con la URL de la cuenta + usuario + contraseña, exactamente lo que vimos en teoría.
+
+
+forma del json de una política
+Choose the plus (+) icon next to the AmazonEC2ReadOnlyAccess policy to view the policy details.
+
+Note: A policy defines what actions are allowed or denied for specific AWS resources. 
+
+This policy is granting permission to List and Describe information about EC2, Elastic Load Balancing, CloudWatch and Auto Scaling. This ability to view resources, but not modify them, is ideal for assigning to a Support role.
+
+The basic structure of the statements in an IAM Policy is:
+
+Effect says whether to Allow or Deny the permissions.
+
+Action specifies the API calls that can be made against an AWS Service (eg cloudwatch:ListMetrics).
+
+Resource defines the scope of entities covered by the policy rule (eg a specific Amazon S3 bucket or Amazon EC2 instance, or * which means any resource).
+
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "s3:Get*",
+                "s3:List*",
+                "s3:Describe*",
+                "s3-object-lambda:Get*",
+                "s3-object-lambda:List*"
+            ],
+            "Resource": "*"
+        }
+    ]
+}
