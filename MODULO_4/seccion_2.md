@@ -142,3 +142,6 @@ Una identidad es "quién eres" para AWS: algo que se puede autenticar (es decir,
 | **Grupo de IAM** | Un **departamento**: todo el personal de Contabilidad puede abrir la oficina de archivos. Si llega un contador nuevo, lo metes en el departamento y hereda los accesos |
 | **Rol de IAM** | Un **carné de visitante o de turno**, que no tiene nombre. Quien lo toma obtiene sus accesos **mientras lo lleva puesto** y luego lo devuelve |
 | **MFA** | Además del carné, la puerta pide tu **huella** |
+
+
+![alt text](image-19.png)
