@@ -110,34 +110,35 @@ Un rol de IAM es una identidad de IAM que se puede crear en la cuenta y que tien
 ![alt text](image-9.png)
 
 
-### Aclaraciones 
+### Aclaraciones
 
+```
 Cuenta de AWS (la tuya)
  ├── Usuario raíz (root): tu correo y contraseña de registro
  ├── Usuarios de IAM: Ana, Carlos, Luisa…
- ├── Grupos de IAM: Desarrolladores (Ana, Carlos), Auditores(Luisa)
+ ├── Grupos de IAM: Desarrolladores (Ana, Carlos), Auditores (Luisa)
  ├── Roles de IAM: RolEC2LeerS3…
  └── Recursos: instancias EC2, buckets de S3, bases de datos…
+```
 
- Cada elemento
-- Cuenta de AWS: es el contenedor de todo: tus recursos, tu facturación y tus identidades. Es la que creaste gratis. Tiene un ID de 12 dígitos.
-- Usuario raíz (root): la identidad con la que creaste la cuenta (tu correo). Tiene acceso total e ilimitado y no se puede restringir con políticas de IAM. AWS recomienda no usarlo para el trabajo diario, solo protegerlo con MFA.
-- Usuario de IAM: una identidad dentro de tu cuenta, para una persona o aplicación. Nace sin permisos (mínimo privilegio) y tú le das solo los que necesita. Inicia sesión con el ID de la cuenta + nombre de usuario + contraseña.
-- Grupo de IAM: un conjunto de usuarios de IAM de la misma cuenta, para asignarles permisos a todos a la vez. Un usuario puede estar en varios grupos, pero los grupos no se anidan.
-- Rol de IAM: una identidad con permisos que no pertenece a nadie en particular. Lo asume temporalmente un usuario, una aplicación o un servicio (como EC2) y entrega credenciales temporales, no una contraseña fija.
+**Cada elemento:**
 
-Una identidad es "quién eres" para AWS: algo que se puede autenticar (demostrar quién es) y que tiene permisos asociados. En IAM hay tres tipos: el usuario raíz, los usuarios de IAM y los roles. Los grupos no son identidades en sí: solo reúnen usuarios para darles permisos.
+- **Cuenta de AWS:** es el contenedor de todo (tus recursos, tu facturación y tus identidades). Es la que creaste gratis y tiene un ID de 12 dígitos.
+- **Usuario raíz (root):** la identidad con la que creaste la cuenta (tu correo). Tiene acceso total e ilimitado y no se puede restringir con políticas de IAM. AWS recomienda no usarlo para el trabajo diario y protegerlo con MFA.
+- **Usuario de IAM:** una identidad dentro de tu cuenta, para una persona o una aplicación. Nace sin permisos (mínimo privilegio) y tú le das solo los que necesita. Inicia sesión con el ID de la cuenta, su nombre de usuario y su contraseña.
+- **Grupo de IAM:** un conjunto de usuarios de IAM de la misma cuenta, para asignarles permisos a todos a la vez. Un usuario puede estar en varios grupos, pero los grupos no se anidan.
+- **Rol de IAM:** una identidad con permisos que no pertenece a nadie en particular. Lo asume temporalmente un usuario, una aplicación o un servicio (como EC2), y entrega credenciales temporales, no una contraseña fija.
 
-##### Analogía: un edificio de oficinas con tarjetas de acceso
+Una identidad es "quién eres" para AWS: algo que se puede autenticar (es decir, que puede demostrar quién es) y que tiene permisos asociados. En IAM hay tres tipos: el usuario raíz, los usuarios de IAM y los roles. Los grupos no son identidades en sí; solo reúnen usuarios para darles permisos.
+
+#### Analogía: un edificio de oficinas con tarjetas de acceso
 
 | AWS | Edificio |
 |---|---|
 | **Cuenta de AWS** | El **edificio** de tu empresa |
 | **Usuario raíz** | El **dueño** del edificio, con la **llave maestra** que abre todo. No la usa a diario; la guarda en una caja fuerte |
-| **Usuario de IAM** | Un **empleado** con su **carné personal** (con nombre y foto). Al entrar no abre ninguna puerta hasta que le activan accesos |
+| **Usuario de IAM** | Un **empleado** con su **carné personal** (con nombre y foto). Al entrar no puede abrir ninguna puerta hasta que le activan los accesos |
 | **Política** | La **lista de puertas** que abre un carné |
-| **Grupo de IAM** | Un **departamento**: todo el personal de Contabilidad abre la oficina de archivos. Si llega un contador nuevo, lo metes al departamento y hereda los accesos |
+| **Grupo de IAM** | Un **departamento**: todo el personal de Contabilidad puede abrir la oficina de archivos. Si llega un contador nuevo, lo metes en el departamento y hereda los accesos |
 | **Rol de IAM** | Un **carné de visitante o de turno**, que no tiene nombre. Quien lo toma obtiene sus accesos **mientras lo lleva puesto** y luego lo devuelve |
 | **MFA** | Además del carné, la puerta pide tu **huella** |
-
-
